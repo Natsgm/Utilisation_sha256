@@ -3,4 +3,5 @@ J'ai mis tous mes codes python sur la traduction et listé le fichiers sha256.
 
 question1:
 question2:
+question3:
 fonctions:
