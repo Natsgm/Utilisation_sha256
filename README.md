@@ -7,3 +7,8 @@ question3:
 retard:
 statistiques:
 fonctions:
+annuaire:
+annuaire_check:
+sha256:
+
+※Les fichiers qui monquent seront rajouté à la rentrée
