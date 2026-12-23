@@ -1,2 +1,4 @@
-# sha
-sha
+Repository sha256
+J'ai mis tous mes codes python sur la traduction et listé le fichiers sha256.
+
+fonctions:
